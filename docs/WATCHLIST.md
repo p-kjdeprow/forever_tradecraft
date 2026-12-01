@@ -28,9 +28,9 @@ and [Swiftfeather Arrow item data](https://www.wowhead.com/forever/item%3D274387
 read-only transaction using `CROWLEY_DATABASE_URL`. It reports coverage by
 default. `--audit PATH` records the spell-by-spell analysis and `--write` updates
 the catalog. Update the target revision and regenerate artifacts for a new
-scan plan. Build and deployment are separate. Revision 12 is staged for the
-verified 70959 build. The installed 71139 client needs its own finalized cache
-and recipe export before a compatible scanner rollout.
+scan plan. Revision 13 targets 71139 and retains the same item IDs, vendor
+supplies, and pools after rerunning the audit against that build's finalized
+cache. See [HANDOFF](HANDOFF.md) for the deployed revision.
 
 ## Revision 9 build promotion (70959; collection qualification in progress)
 

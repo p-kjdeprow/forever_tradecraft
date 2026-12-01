@@ -50,7 +50,7 @@ def test_selected_target_is_identity_only_and_plan_is_cached(
     assert not hasattr(target, "game_root")
     assert not hasattr(target, "wine_prefix")
     plan = canonical_plan(target)
-    assert plan["revision"] == 12
+    assert plan["revision"] == 13
     assert len(plan["itemIDs"]) == 977
     assert len(plan["pools"]["core"]) == 509
     assert len(plan["pools"]["discovery"]) == 0

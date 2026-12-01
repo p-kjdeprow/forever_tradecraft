@@ -434,7 +434,7 @@ def load_merchant_route(
         if latest is None:
             raise MarketDataNotFound("No market sweep for the requested route")
         sid, started, finished, build = int(latest[0]), int(latest[1]), int(latest[2]), str(latest[3])
-        if build != catalog()["client_build"]:
+        if build not in catalog()["client_builds"]:
             raise MarketDataNotFound("Route catalog differs from the client build")
         facts, all_recipes = load_client_data(
             conn, build, extra_vendor_supply_ids=frozenset(v["item_id"] for v in catalog()["vendor_supplies"])

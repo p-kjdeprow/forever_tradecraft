@@ -2,13 +2,13 @@
 
 Updated 2026-12-01.
 
-## Operator hold
+## Scanner recovery
 
-The user stopped the scanner for Codex quota diagnosis and requested a normal WoW
-close on 2026-11-19. The 2026-12-01 reboot brought the enabled host and companion
-services back up. The host reports `startup_blocked/multiple_battle_net_windows`,
-and no new accepted sweeps have arrived. No game input or screenshots were used in
-the quota audit. Private evidence: `~/.local/state/crowley/quota-audit-20261119/`.
+The user authorized resuming scans. After reboot, Battle.net had multiple windows
+and WoW had updated to 71139. A normal in-game exit finalized the 71139 cache.
+The matching recipe export, coverage audit, and deployment receipts are in
+`~/.local/state/crowley/scan-recovery-71139/`. Compare the house's latest accepted
+sweep with the installed plan before reporting fresh collection.
 
 ## Authorization and scope
 
@@ -19,13 +19,13 @@ crafting automation are outside scope. Steam Deck deployment was cancelled.
 
 ## Deployed desktop
 
-- Forever build `1.60.1.70959`, target `forever-us-camwow7`, character Dandune,
+- Forever build `1.60.1.71139`, target `forever-us-camwow7`, character Dandune,
   Alliance. The installed host owns launch, AH opening and save/ACK reloads.
 - Compatible runtime is the 8b755b9 baseline plus the startup observation-retry
   hotfix. Natural-input/uinput and two-hour listing source changes are **not deployed**.
-- Catalog/target revision 11: 509 core + 344 cold IDs, six slices; 566/567 queries
+- Catalog/target revision 13: 509 core + 468 cold IDs, six slices; 587 queries
   per sweep, 900-second cadence, 750-second cap. Existing IDs were preserved.
-- Server image: `sha256:4d59fd4ed567f45cfa9e8676184d8c8f5cf2eeb2777a60081b1719ce617655f6`.
+- Server image: `sha256:351c4815b76555e9ad370c0fd83f842edb77b17d08d03fc89ad2adaef65cdd89`.
   Database and mounts were preserved. Source edits alone do not deploy packages.
 - Last qualification: sweeps 1011/1012 each queried all 567 items, including all
   176 route dependencies; durations 729/651s, starts 900s apart. These are historical
@@ -33,19 +33,13 @@ crafting automation are outside scope. Steam Deck deployment was cancelled.
 
 ## Profession expansion
 
-Crafting now supports Tailoring through 250 and Engineering through 300 in
-separate dashboard groups alongside Alchemy. The recipe audit and revision 12
-catalog are in [WATCHLIST](WATCHLIST.md). The catalog adds 124 cold queries and
-five vendor supplies from the verified 70959 export. The market server is deployed with the installed
-revision 11 common package. On the last accepted sweep 1080 it returns 61
-Tailoring and 41 Engineering positive-margin candidates from historical data.
-Revision 12 wheels and the spell audit are under `~/.local/state/crowley/profession-expansion-20261201/`.
-
-The installed WoW product advanced to **1.60.1.71139** after reboot. The finalized DBCache.bin and
-latest imported recipe facts are still **70959**. Keep 70959 data tied to its
-original build. A live rollout requires a finalized 71139 cache, a normalized
-export, a fresh coverage audit and compatible target/server/addon resources.
-The revision 12 game-side plan has not been installed.
+Crafting supports Tailoring through 250 and Engineering through 300 in separate
+dashboard groups alongside Alchemy. The [WATCHLIST](WATCHLIST.md) records the
+initial profession audit on 70959. The 71139 export imported 2,283 recipes and
+4,599 item facts. Revision 13 retains the 124 new cold queries and five vendor
+supplies after rerunning the coverage audit. Recipe facts and sweep prices remain
+keyed by build. The Merchant's Favor catalog covers the verified recipe identities
+on both builds.
 
 ## Retained functionality
 

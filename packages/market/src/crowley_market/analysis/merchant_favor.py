@@ -273,7 +273,7 @@ def load_merchant_favor(conn: Any, house: str, *, now_epoch: float | None = None
         if latest is None:
             raise MarketDataNotFound(f"no market sweep for house {house!r}")
         sweep_id, finished, build = latest
-        if str(build) != catalog()["client_build"]:
+        if str(build) not in catalog()["client_builds"]:
             raise MarketDataNotFound("Merchant's Favor catalog does not match the latest client build")
         books = load_price_books(conn, int(sweep_id), scan_item_ids(), now)
         return build_comparison(

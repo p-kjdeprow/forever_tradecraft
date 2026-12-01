@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-11-18",
-  "client_build": "1.60.1.70959",
+  "client_builds": ["1.60.1.70959", "1.60.1.71139"],
   "faction": "Azeroth Commerce Authority",
   "vendor": "Nina Surefire",
   "location": "Three Corners, Redridge Mountains",

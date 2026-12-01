@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "first-run",
-  "revision": 12,
-  "client_build": "1.60.1.70959",
+  "revision": 13,
+  "client_build": "1.60.1.71139",
   "reviewed_on": "2026-12-01",
   "initial_price_levels": 20,
   "items": [

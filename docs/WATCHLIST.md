@@ -1,5 +1,37 @@
 # First run scan catalog
 
+## Revision 12: Tailoring and Engineering
+
+Revision 12 was generated from the verified Forever build 1.60.1.70959 export.
+The audit evaluated 471 normalized Tailoring recipes and 263 Engineering recipes.
+It found 230 Tailoring recipes through 250 and 211 Engineering recipes through
+300 with a fixed output and market-priceable dependency shapes. These are
+coverage counts. A strategy still needs observed sale and material quotes and a
+positive margin within the dashboard's assumed budget. Bound items, missing
+item facts and unproven skill eligibility are recorded separately in the audit.
+When the export lacks an exact learning rank, the dashboard uses its existing
+conservative yellow-skill threshold and asks the reader to verify training.
+
+The plan retains all 853 earlier active IDs and adds 124 cold IDs. It has 509
+core and 468 cold IDs across six slices, for 587 planned queries per sweep.
+The existing 900-second cadence and 750-second cap still apply. Each cold
+slice runs once per six sweeps. Confirm coverage across a full rotation before
+claiming fresh prices for the entire expanded catalog.
+
+Razor Arrow, Wooden Stock, Heavy Stock, Engineer's Ink and Blank Parchment use
+verified vendor availability with native bundle amounts and prices. The created
+Swiftfeather Arrow is distinct from its bind-on-pickup schematic and is admitted
+for observation. [Forever vendor inventory](https://www.wowhead.com/forever/npc%3D242498/reagent-bot)
+and [Swiftfeather Arrow item data](https://www.wowhead.com/forever/item%3D274387/swiftfeather-arrow).
+
+`tools/profession_scan_coverage.py` reads the verified build's export in a
+read-only transaction using `CROWLEY_DATABASE_URL`. It reports coverage by
+default. `--audit PATH` records the spell-by-spell analysis and `--write` updates
+the catalog. Update the target revision and regenerate artifacts for a new
+scan plan. Build and deployment are separate. Revision 12 is staged for the
+verified 70959 build. The installed 71139 client needs its own finalized cache
+and recipe export before a compatible scanner rollout.
+
 ## Revision 9 build promotion (70959; collection qualification in progress)
 
 On 2026-11-17, Battle.net updated the selected client to **1.60.1.70959**. The

@@ -20,7 +20,7 @@
   },
   "scan": {
     "catalogId": "first-run",
-    "catalogRevision": 11,
+    "catalogRevision": 12,
     "cadenceSeconds": 900,
     "sweepCapSeconds": 750,
     "coldSlices": 6,

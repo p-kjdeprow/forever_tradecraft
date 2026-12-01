@@ -288,7 +288,9 @@ def _summary(sweep_id: int, finished_epoch: int, count: int = 12) -> dict:
             "alchemy": 225,
             "tailoring": 150,
             "alchemy_planning_cap": 300,
-            "tailoring_planning_cap": 300,
+            "tailoring_planning_cap": 250,
+            "engineering": None,
+            "engineering_planning_cap": 300,
             "budget_copper": 100000,
             "recipes_assumed_owned": True,
         },
@@ -849,8 +851,8 @@ def test_corrupt_profile_mismatched_and_blocked_storage_do_not_block_live_render
     runtime = _dashboard_runtime()
     actual = _node(
         f"""
-const key = "crowley.trading-summary.v1.us-normal-alliance.1.60.1.70938.alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
-const malformedStorage = {{ getItem: (requested) => requested === key ? JSON.stringify({json.dumps({**wrong_profile, "summary": malformed, "profile_key": "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow"})}) : null, setItem: () => {{}} }};
+const key = "crowley.trading-summary.v1.us-normal-alliance.1.60.1.70938.alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
+const malformedStorage = {{ getItem: (requested) => requested === key ? JSON.stringify({json.dumps({**wrong_profile, "summary": malformed, "profile_key": "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow"})}) : null, setItem: () => {{}} }};
 const mismatchStorage = {{ getItem: (requested) => requested === key ? JSON.stringify({json.dumps(wrong_profile)}) : null, setItem: () => {{}} }};
 const blockedStorage = new Proxy({{}}, {{ get: () => {{ throw new Error("storage blocked"); }} }});
 function reply(value, ok = true, status = 200) {{ return {{ ok, status, json: () => Promise.resolve(value) }}; }}
@@ -918,7 +920,7 @@ def test_house_build_and_profile_cache_isolation_and_old_house_response_race():
     actual = _node(
         f"""
 const values = new Map();
-const profileKey = "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
+const profileKey = "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
 const cacheKey = (house, build) => `crowley.trading-summary.v1.${{encodeURIComponent(house)}}.${{encodeURIComponent(build)}}.${{profileKey}}`;
 const cacheEntry = (summary, override = {{}}) => JSON.stringify({{ version: 1, house: summary.house, client_build: summary.client_build, profile_key: profileKey, summary, ...override }});
 values.set(cacheKey("us-normal-alliance", "1.60.1.70938"), cacheEntry({json.dumps(default_summary)}));
@@ -1145,7 +1147,12 @@ def test_page_has_no_token_prompt_session_storage_or_external_runtime_assets():
     skill_select = re.search(r'<select id="profession-skill"[^>]*>(.*?)</select>', html, re.DOTALL)
     assert profit_select and skill_select
     assert re.findall(r'<option value="(\d+)">', profit_select[1]) == ["50", "100", "300", "500", "1000"]
-    assert re.findall(r'<option value="(\d+)"(?: selected)?>', skill_select[1]) == ["150", "225", "300"]
+    assert re.findall(r'<option value="(\d+)"(?: selected)?>', skill_select[1]) == [
+        "150",
+        "225",
+        "250",
+        "300",
+    ]
     assert "Net profit is shown per item" in html
     assert not re.search(
         r"(?:sessionStorage|\.prompt\s*\(|Authorization\s*:|api[_-]?token)", html, re.IGNORECASE
@@ -1284,7 +1291,7 @@ def test_old_top_ten_cache_stays_limited_until_full_pool_refresh_then_upgrades()
     runtime = _dashboard_runtime()
     actual = _node(
         f"""
-const profile = "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
+const profile = "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
 const legacyKey = "crowley.trading-summary.v1.us-normal-alliance.1.60.1.70938." + profile;
 const currentKey = "crowley.trading-summary.v2.us-normal-alliance.1.60.1.70938." + profile;
 const values = new Map([[legacyKey, JSON.stringify({{ version: 1, house: "us-normal-alliance", client_build: "1.60.1.70938", profile_key: profile, summary: {json.dumps(legacy_summary)} }})]]);
@@ -1347,7 +1354,7 @@ def test_v1_bridge_cache_with_full_candidates_is_restored_and_malformed_pool_is_
     runtime = _dashboard_runtime()
     actual = _node(
         f"""
-const profile = "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
+const profile = "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
 const key = "crowley.trading-summary.v1.us-normal-alliance.1.60.1.70938." + profile;
 const entry = (summary) => JSON.stringify({{ version: 1, house: summary.house, client_build: summary.client_build, profile_key: profile, summary }});
 const validValues = new Map([[key, entry({json.dumps(bridge_summary)})]]);
@@ -1402,7 +1409,7 @@ def test_unknown_zero_and_slow_activity_render_in_fresh_and_saved_profit_pool():
     summary.update(candidates=candidates, opportunities=candidates[:10])
     actual = _node(
         f"""
-const profile = "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
+const profile = "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
 const key = "crowley.trading-summary.v2.us-normal-alliance.1.60.1.70938." + profile;
 const values = new Map([[key, JSON.stringify({{ version: 2, house: "us-normal-alliance", client_build: "1.60.1.70938", profile_key: profile, summary: {json.dumps(summary)} }})]]);
 const storage = {{ getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v) }};
@@ -1496,8 +1503,8 @@ const settle = async () => {{ for (let i = 0; i < 12; i += 1) await Promise.reso
 }})().catch(error => {{ console.error(error); process.exitCode = 1; }});
 """
     )
-    assert actual["initial"]["selected"] == "225"
-    assert "Rank 11" in actual["initial"]["cards"][0]
+    assert actual["initial"]["selected"] == "300"
+    assert "Rank 01" in actual["initial"]["cards"][0]
     for skill, first, count in [("150", "Rank 21", 12), ("225", "Rank 11", 22), ("300", "Rank 01", 25)]:
         result = actual["changes"][skill]
         assert result["selected"] == skill
@@ -1510,7 +1517,7 @@ const settle = async () => {{ for (let i = 0; i < 12; i += 1) await Promise.reso
     assert actual["reload"]["skill"] == "150"
     assert actual["reload"]["profit"] == "1000"
     assert actual["reload"]["cards"] == actual["combined"]["cards"]
-    assert actual["corruptSelection"] == "225"
+    assert actual["corruptSelection"] == "300"
     assert actual["blockedSelection"] == "300"
 
 
@@ -1521,11 +1528,13 @@ def test_profession_groups_have_independent_limits_after_filters_and_survive_cac
         "finished_epoch": 1_800_003_600,
         "client_build": "1.60.1.70938",
     }
-    candidates = [_ranked_candidate(index, "1000", 1) for index in range(1, 71)]
+    candidates = [_ranked_candidate(index, "1000", 1) for index in range(1, 106)]
     for index, row in enumerate(candidates):
-        row["profession"] = "alchemy" if index < 35 else "tailoring"
+        row["profession"] = ("alchemy", "tailoring", "engineering")[index // 35]
         row.update(required_skill=300 if index % 7 == 0 else 150)
         row["eligibility_skill"] = row["required_skill"]
+    candidates[36].update(required_skill=250, eligibility_skill=250)
+    candidates[37].update(required_skill=251, eligibility_skill=251)
     summary = _summary(61, latest["finished_epoch"], count=0)
     summary.update(candidates=candidates, opportunities=candidates[:10])
     actual = _node(
@@ -1550,6 +1559,9 @@ const snapshot = page => page.nodes.get('opportunities').children.map(group => (
   const page = mountDashboard(storage);
   await settle();
   const initial = snapshot(page);
+  page.nodes.get('profession-skill').value = '250';
+  page.nodes.get('profession-skill').listeners.change();
+  const skill250 = snapshot(page);
   page.nodes.get('profession-skill').value = '300';
   page.nodes.get('profession-skill').listeners.change();
   const skill300 = snapshot(page);
@@ -1562,21 +1574,25 @@ const snapshot = page => page.nodes.get('opportunities').children.map(group => (
   reloaded.nodes.get('profession-skill').value = '150';
   reloaded.nodes.get('profession-skill').listeners.change();
   const emptyAlchemy = snapshot(reloaded);
-  console.log(JSON.stringify({{ initial, skill300, cached, emptyAlchemy, summaryCalls }}));
+  console.log(JSON.stringify({{ initial, skill250, skill300, cached, emptyAlchemy, summaryCalls }}));
 }})().catch(error => {{ console.error(error); process.exitCode=1; }});
 """
     )
     for snapshot in (actual["initial"], actual["skill300"], actual["cached"]):
-        assert [group["heading"] for group in snapshot] == ["Alchemy", "Tailoring"]
-        assert [len(group["cards"]) for group in snapshot] == [25, 25]
+        assert [group["heading"] for group in snapshot] == ["Alchemy", "Tailoring", "Engineering"]
+        assert [len(group["cards"]) for group in snapshot] == [25, 25, 25]
         assert all(group["cards"][0].startswith("#1Rank ") for group in snapshot)
         assert all(group["cards"][-1].startswith("#25Rank ") for group in snapshot)
-    assert "of 30 matching" in actual["initial"][0]["count"]
+    assert "of 35 matching" in actual["initial"][0]["count"]
+    assert "of 30 matching" in actual["skill250"][0]["count"]
+    assert "of 29 matching" in actual["skill300"][1]["count"]
+    assert "of 30 matching" in actual["skill250"][2]["count"]
     assert "of 35 matching" in actual["skill300"][0]["count"]
-    assert actual["initial"][0]["cards"][0] == "#1Rank 02"
+    assert actual["initial"][0]["cards"][0] == "#1Rank 01"
     assert actual["initial"][1]["cards"][0] == "#1Rank 37"
     assert actual["skill300"][0]["cards"][0] == "#1Rank 01"
-    assert actual["skill300"][1]["cards"][0] == "#1Rank 36"
+    assert actual["skill300"][1]["cards"][0] == "#1Rank 37"
+    assert actual["skill300"][2]["cards"][0] == "#1Rank 71"
     assert actual["cached"] == actual["skill300"]
     assert actual["summaryCalls"] == 1
     assert actual["emptyAlchemy"][0]["cards"] == []

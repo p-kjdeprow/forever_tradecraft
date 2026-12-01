@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "id": "first-run",
-  "revision": 11,
+  "revision": 12,
   "client_build": "1.60.1.70959",
-  "reviewed_on": "2026-11-18",
+  "reviewed_on": "2026-12-01",
   "initial_price_levels": 20,
   "items": [
     {
@@ -2346,6 +2346,29 @@
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/leatherworking-plans.json",
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/tailoring-plans.json",
         "https://www.wowhead.com/forever/item=2997"
+      ]
+    },
+    {
+      "item_id": 3030,
+      "name": "Razor Arrow",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "excluded",
+      "pool": "cold",
+      "reason": "The reference route explicitly buys this supply from a vendor; use build-pinned bundle facts.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=3030/razor-arrow"
       ]
     },
     {
@@ -6286,6 +6309,52 @@
       ]
     },
     {
+      "item_id": 4399,
+      "name": "Wooden Stock",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "excluded",
+      "pool": "cold",
+      "reason": "The reference route explicitly buys this supply from a vendor; use build-pinned bundle facts.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/npc=242498/reagent-bot"
+      ]
+    },
+    {
+      "item_id": 4400,
+      "name": "Heavy Stock",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "excluded",
+      "pool": "cold",
+      "reason": "The reference route explicitly buys this supply from a vendor; use build-pinned bundle facts.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=4400/heavy-stock"
+      ]
+    },
+    {
       "item_id": 4401,
       "name": "Mechanical Squirrel Box",
       "category": "utility",
@@ -8537,6 +8606,29 @@
       ]
     },
     {
+      "item_id": 6530,
+      "name": "Nightcrawlers",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=6530"
+      ]
+    },
+    {
       "item_id": 6533,
       "name": "Aquadynamic Fish Attractor",
       "category": "enhancements",
@@ -9786,6 +9878,29 @@
       ]
     },
     {
+      "item_id": 7189,
+      "name": "Goblin Rocket Boots",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=7189"
+      ]
+    },
+    {
       "item_id": 7191,
       "name": "Fused Wiring",
       "category": "components",
@@ -9933,6 +10048,29 @@
         "https://bindonforever.com/item/7377",
         "https://bindonforever.com/professions/leatherworking",
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/leatherworking-plans.json"
+      ]
+    },
+    {
+      "item_id": 7387,
+      "name": "Dusky Belt",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=7387"
       ]
     },
     {
@@ -11274,6 +11412,29 @@
       "source_urls": [
         "https://bindonforever.com/item/9036",
         "https://bindonforever.com/professions/alchemy"
+      ]
+    },
+    {
+      "item_id": 9060,
+      "name": "Inlaid Mithril Cylinder",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=9060"
       ]
     },
     {
@@ -13136,11 +13297,11 @@
       ]
     },
     {
-      "item_id": 10502,
-      "name": "Spellpower Goggles Xtreme",
+      "item_id": 10501,
+      "name": "Catseye Ultra Goggles",
       "category": "equipment",
       "tags": [
-        "reference-route"
+        "profession-strategy"
       ],
       "professions": [
         "engineering"
@@ -13148,16 +13309,88 @@
       "roles": [
         "output"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Retained from a profession leveling route; needs a specific market use and turnover evidence before admission to the scan plan.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10501"
+      ]
+    },
+    {
+      "item_id": 10502,
+      "name": "Spellpower Goggles Xtreme",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy",
+        "reference-route"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "bind_on_equip",
       "source_urls": [
         "https://bindonforever.com/item/10502",
         "https://bindonforever.com/professions/engineering",
-        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json"
+        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json",
+        "https://www.wowhead.com/forever/item=10502"
+      ]
+    },
+    {
+      "item_id": 10503,
+      "name": "Rose Colored Goggles",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10503"
+      ]
+    },
+    {
+      "item_id": 10504,
+      "name": "Green Lens",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10504"
       ]
     },
     {
@@ -13185,6 +13418,29 @@
         "https://bindonforever.com/item/10505",
         "https://bindonforever.com/professions/engineering",
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json"
+      ]
+    },
+    {
+      "item_id": 10506,
+      "name": "Deepdive Helmet",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10506"
       ]
     },
     {
@@ -13238,6 +13494,29 @@
       ]
     },
     {
+      "item_id": 10510,
+      "name": "Mithril Heavy-bore Rifle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10510"
+      ]
+    },
+    {
       "item_id": 10512,
       "name": "Hi-Impact Mithril Slugs",
       "category": "consumables",
@@ -13262,6 +13541,29 @@
       ]
     },
     {
+      "item_id": 10513,
+      "name": "Mithril Gyro-Shot",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10513"
+      ]
+    },
+    {
       "item_id": 10514,
       "name": "Mithril Frag Bomb",
       "category": "consumables",
@@ -13283,6 +13585,54 @@
       "source_urls": [
         "https://bindonforever.com/item/10514",
         "https://bindonforever.com/professions/engineering"
+      ]
+    },
+    {
+      "item_id": 10518,
+      "name": "Parachute Cloak",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10518"
+      ]
+    },
+    {
+      "item_id": 10546,
+      "name": "Deadly Scope",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10546"
       ]
     },
     {
@@ -13422,6 +13772,53 @@
       ]
     },
     {
+      "item_id": 10562,
+      "name": "Hi-Explosive Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10562"
+      ]
+    },
+    {
+      "item_id": 10576,
+      "name": "Mithril Mechanical Dragonling",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10576"
+      ]
+    },
+    {
       "item_id": 10577,
       "name": "Goblin Mortar",
       "category": "equipment",
@@ -13469,6 +13866,30 @@
       "source_urls": [
         "https://bindonforever.com/item/10579",
         "https://bindonforever.com/professions/engineering"
+      ]
+    },
+    {
+      "item_id": 10586,
+      "name": "The Big One",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10586"
       ]
     },
     {
@@ -13623,10 +14044,34 @@
       ]
     },
     {
+      "item_id": 10647,
+      "name": "Engineer's Ink",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "excluded",
+      "pool": "cold",
+      "reason": "The reference route explicitly buys this supply from a vendor; use build-pinned bundle facts.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/npc=242498/reagent-bot"
+      ]
+    },
+    {
       "item_id": 10648,
       "name": "Blank Parchment",
       "category": "trade_goods",
       "tags": [
+        "profession-strategy",
         "reference-route"
       ],
       "professions": [
@@ -13635,16 +14080,17 @@
       "roles": [
         "input"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Price a selected material or intermediate used by profession chains; compare buying it with crafting it where a recipe exists.",
+      "status": "excluded",
+      "pool": "cold",
+      "reason": "The reference route explicitly buys this supply from a vendor; use build-pinned bundle facts.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/10648",
         "https://bindonforever.com/professions/engineering",
-        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json"
+        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json",
+        "https://www.wowhead.com/forever/item=10648/blank-parchment"
       ]
     },
     {
@@ -13718,6 +14164,98 @@
       "source_urls": [
         "https://bindonforever.com/item/10719",
         "https://bindonforever.com/professions/engineering"
+      ]
+    },
+    {
+      "item_id": 10720,
+      "name": "Gnomish Net-o-Matic Projector",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10720"
+      ]
+    },
+    {
+      "item_id": 10721,
+      "name": "Gnomish Harm Prevention Belt",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10721"
+      ]
+    },
+    {
+      "item_id": 10724,
+      "name": "Gnomish Rocket Boots",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10724"
+      ]
+    },
+    {
+      "item_id": 10726,
+      "name": "Gnomish Mind Control Cap",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=10726"
       ]
     },
     {
@@ -13857,6 +14395,29 @@
       "source_urls": [
         "https://bindonforever.com/item/10998",
         "https://bindonforever.com/professions/enchanting"
+      ]
+    },
+    {
+      "item_id": 11040,
+      "name": "Morrowgrain",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=11040"
       ]
     },
     {
@@ -14771,6 +15332,7 @@
       "name": "Dense Stone",
       "category": "trade_goods",
       "tags": [
+        "profession-strategy",
         "recipe-dependency",
         "stone"
       ],
@@ -14782,9 +15344,9 @@
       "roles": [
         "input"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Price a selected material or intermediate used by profession chains; compare buying it with crafting it where a recipe exists.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
@@ -14792,7 +15354,8 @@
         "https://bindonforever.com/item/12365",
         "https://bindonforever.com/professions/blacksmithing",
         "https://bindonforever.com/professions/engineering",
-        "https://bindonforever.com/professions/mining"
+        "https://bindonforever.com/professions/mining",
+        "https://www.wowhead.com/forever/item=12365"
       ]
     },
     {
@@ -14897,7 +15460,8 @@
       "name": "Enchanted Thorium Bar",
       "category": "trade_goods",
       "tags": [
-        "enchanting"
+        "enchanting",
+        "profession-strategy"
       ],
       "professions": [
         "blacksmithing",
@@ -14907,9 +15471,9 @@
       "roles": [
         "input"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Price a selected material or intermediate used by profession chains; compare buying it with crafting it where a recipe exists.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
@@ -14917,7 +15481,8 @@
         "https://bindonforever.com/item/12655",
         "https://bindonforever.com/professions/blacksmithing",
         "https://bindonforever.com/professions/enchanting",
-        "https://bindonforever.com/professions/engineering"
+        "https://bindonforever.com/professions/engineering",
+        "https://www.wowhead.com/forever/item=12655"
       ]
     },
     {
@@ -16669,6 +17234,98 @@
       ]
     },
     {
+      "item_id": 13863,
+      "name": "Runecloth Gloves",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=13863"
+      ]
+    },
+    {
+      "item_id": 13864,
+      "name": "Runecloth Boots",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=13864"
+      ]
+    },
+    {
+      "item_id": 13865,
+      "name": "Runecloth Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=13865"
+      ]
+    },
+    {
+      "item_id": 13866,
+      "name": "Runecloth Headband",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=13866"
+      ]
+    },
+    {
       "item_id": 13868,
       "name": "Frostweave Robe",
       "category": "equipment",
@@ -16738,6 +17395,29 @@
       "source_urls": [
         "https://bindonforever.com/item/13870",
         "https://bindonforever.com/professions/tailoring"
+      ]
+    },
+    {
+      "item_id": 13871,
+      "name": "Frostweave Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=13871"
       ]
     },
     {
@@ -16987,6 +17667,52 @@
       ]
     },
     {
+      "item_id": 14044,
+      "name": "Cindercloth Cloak",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14044"
+      ]
+    },
+    {
+      "item_id": 14045,
+      "name": "Cindercloth Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14045"
+      ]
+    },
+    {
       "item_id": 14046,
       "name": "Runecloth Bag",
       "category": "containers",
@@ -17126,6 +17852,213 @@
       ]
     },
     {
+      "item_id": 14103,
+      "name": "Brightcloth Cloak",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14103"
+      ]
+    },
+    {
+      "item_id": 14104,
+      "name": "Brightcloth Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14104"
+      ]
+    },
+    {
+      "item_id": 14107,
+      "name": "Felcloth Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14107"
+      ]
+    },
+    {
+      "item_id": 14108,
+      "name": "Felcloth Boots",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14108"
+      ]
+    },
+    {
+      "item_id": 14111,
+      "name": "Felcloth Hood",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14111"
+      ]
+    },
+    {
+      "item_id": 14132,
+      "name": "Wizardweave Leggings",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14132"
+      ]
+    },
+    {
+      "item_id": 14134,
+      "name": "Cloak of Fire",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14134"
+      ]
+    },
+    {
+      "item_id": 14136,
+      "name": "Robe of Winter Night",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14136"
+      ]
+    },
+    {
+      "item_id": 14137,
+      "name": "Mooncloth Leggings",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14137"
+      ]
+    },
+    {
       "item_id": 14141,
       "name": "Ghostweave Vest",
       "category": "equipment",
@@ -17195,6 +18128,29 @@
       "source_urls": [
         "https://bindonforever.com/item/14143",
         "https://bindonforever.com/professions/tailoring"
+      ]
+    },
+    {
+      "item_id": 14144,
+      "name": "Ghostweave Pants",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=14144"
       ]
     },
     {
@@ -17739,11 +18695,35 @@
       ]
     },
     {
+      "item_id": 15846,
+      "name": "Salt Shaker",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=15846"
+      ]
+    },
+    {
       "item_id": 15992,
       "name": "Dense Blasting Powder",
       "category": "components",
       "tags": [
         "engineering",
+        "profession-strategy",
         "recipe-dependency",
         "reference-route"
       ],
@@ -17754,16 +18734,17 @@
         "input",
         "output"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Price a selected material or intermediate used by profession chains; compare buying it with crafting it where a recipe exists.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/15992",
         "https://bindonforever.com/professions/engineering",
-        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json"
+        "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json",
+        "https://www.wowhead.com/forever/item=15992"
       ]
     },
     {
@@ -17771,7 +18752,8 @@
       "name": "Thorium Grenade",
       "category": "consumables",
       "tags": [
-        "engineering"
+        "engineering",
+        "profession-strategy"
       ],
       "professions": [
         "engineering"
@@ -17779,15 +18761,16 @@
       "roles": [
         "output"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Observe input-to-output margins and repeat-use demand for a selected consumable; turnover is not yet measured.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/15993",
-        "https://bindonforever.com/professions/engineering"
+        "https://bindonforever.com/professions/engineering",
+        "https://www.wowhead.com/forever/item=15993"
       ]
     },
     {
@@ -17819,11 +18802,11 @@
       ]
     },
     {
-      "item_id": 15997,
-      "name": "Thorium Shells",
-      "category": "consumables",
+      "item_id": 15995,
+      "name": "Thorium Rifle",
+      "category": "equipment",
       "tags": [
-        "engineering"
+        "profession-strategy"
       ],
       "professions": [
         "engineering"
@@ -17831,15 +18814,86 @@
       "roles": [
         "output"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Observe input-to-output margins and repeat-use demand for a selected consumable; turnover is not yet measured.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=15995"
+      ]
+    },
+    {
+      "item_id": 15996,
+      "name": "Lifelike Mechanical Toad",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=15996"
+      ]
+    },
+    {
+      "item_id": 15997,
+      "name": "Thorium Shells",
+      "category": "consumables",
+      "tags": [
+        "engineering",
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/15997",
-        "https://bindonforever.com/professions/engineering"
+        "https://bindonforever.com/professions/engineering",
+        "https://www.wowhead.com/forever/item=15997"
+      ]
+    },
+    {
+      "item_id": 15999,
+      "name": "Spellpower Goggles Xtreme Plus",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=15999"
       ]
     },
     {
@@ -17861,6 +18915,214 @@
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://www.wowhead.com/forever/item=16000"
+      ]
+    },
+    {
+      "item_id": 16004,
+      "name": "Dark Iron Rifle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16004"
+      ]
+    },
+    {
+      "item_id": 16005,
+      "name": "Dark Iron Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16005"
+      ]
+    },
+    {
+      "item_id": 16006,
+      "name": "Delicate Arcanite Converter",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16006"
+      ]
+    },
+    {
+      "item_id": 16007,
+      "name": "Flawless Arcanite Rifle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16007"
+      ]
+    },
+    {
+      "item_id": 16008,
+      "name": "Master Engineer's Goggles",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16008"
+      ]
+    },
+    {
+      "item_id": 16009,
+      "name": "Voice Amplification Modulator",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16009"
+      ]
+    },
+    {
+      "item_id": 16022,
+      "name": "Arcanite Dragonling",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16022"
+      ]
+    },
+    {
+      "item_id": 16023,
+      "name": "Masterwork Target Dummy",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16023"
+      ]
+    },
+    {
+      "item_id": 16040,
+      "name": "Arcane Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=16040"
       ]
     },
     {
@@ -18049,6 +19311,7 @@
       "category": "trade_goods",
       "tags": [
         "enchanting",
+        "profession-strategy",
         "recipe-dependency"
       ],
       "professions": [
@@ -18058,16 +19321,17 @@
       "roles": [
         "input"
       ],
-      "status": "research",
-      "pool": "core",
-      "reason": "Price a selected material or intermediate used by profession chains; compare buying it with crafting it where a recipe exists.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
       "auction_eligibility": "unverified",
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/16204",
         "https://bindonforever.com/professions/enchanting",
-        "https://bindonforever.com/professions/engineering"
+        "https://bindonforever.com/professions/engineering",
+        "https://www.wowhead.com/forever/item=16204"
       ]
     },
     {
@@ -18362,6 +19626,52 @@
       ]
     },
     {
+      "item_id": 18168,
+      "name": "Force Reactive Disk",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18168"
+      ]
+    },
+    {
+      "item_id": 18232,
+      "name": "Field Repair Bot 74A",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18232"
+      ]
+    },
+    {
       "item_id": 18240,
       "name": "Ogre Tannin",
       "category": "trade_goods",
@@ -18488,6 +19798,52 @@
       ]
     },
     {
+      "item_id": 18282,
+      "name": "Core Marksman Rifle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18282"
+      ]
+    },
+    {
+      "item_id": 18283,
+      "name": "Biznicks 247x128 Accurascope",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18283"
+      ]
+    },
+    {
       "item_id": 18294,
       "name": "Draught of Greater Water Breathing",
       "category": "consumables",
@@ -18513,6 +19869,29 @@
       ]
     },
     {
+      "item_id": 18587,
+      "name": "Goblin Jumper Cables XL",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18587"
+      ]
+    },
+    {
       "item_id": 18588,
       "name": "Ez-Thro Dynamite II",
       "category": "consumables",
@@ -18534,6 +19913,29 @@
       "source_urls": [
         "https://bindonforever.com/item/18588",
         "https://bindonforever.com/professions/engineering"
+      ]
+    },
+    {
+      "item_id": 18594,
+      "name": "Powerful Seaforium Charge",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18594"
       ]
     },
     {
@@ -18563,6 +19965,144 @@
         "https://bindonforever.com/professions/engineering",
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/engineering-plans.json",
         "https://www.wowhead.com/forever/item=18631"
+      ]
+    },
+    {
+      "item_id": 18634,
+      "name": "Gyrofreeze Ice Reflector",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18634"
+      ]
+    },
+    {
+      "item_id": 18637,
+      "name": "Major Recombobulator",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18637"
+      ]
+    },
+    {
+      "item_id": 18638,
+      "name": "Hyper-Radiant Flame Reflector",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18638"
+      ]
+    },
+    {
+      "item_id": 18639,
+      "name": "Ultra-Flash Shadow Reflector",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18639"
+      ]
+    },
+    {
+      "item_id": 18641,
+      "name": "Dense Dynamite",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18641"
+      ]
+    },
+    {
+      "item_id": 18645,
+      "name": "Gnomish Alarm-O-Bot",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18645"
       ]
     },
     {
@@ -18611,6 +20151,29 @@
       "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/18653"
+      ]
+    },
+    {
+      "item_id": 18660,
+      "name": "World Enlarger",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18660"
       ]
     },
     {
@@ -18664,6 +20227,77 @@
       ]
     },
     {
+      "item_id": 18984,
+      "name": "Dimensional Ripper - Everlook",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18984"
+      ]
+    },
+    {
+      "item_id": 18986,
+      "name": "Ultrasafe Transporter: Gadgetzan",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=18986"
+      ]
+    },
+    {
+      "item_id": 19026,
+      "name": "Snake Burst Firework",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=19026"
+      ]
+    },
+    {
       "item_id": 19441,
       "name": "Huge Venom Sac",
       "category": "trade_goods",
@@ -18708,6 +20342,29 @@
       "source_urls": [
         "https://bindonforever.com/item/19726",
         "https://bindonforever.com/professions/tailoring"
+      ]
+    },
+    {
+      "item_id": 19774,
+      "name": "Souldarite",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=19774"
       ]
     },
     {
@@ -18757,6 +20414,52 @@
       "source_urls": [
         "https://bindonforever.com/item/19943",
         "https://bindonforever.com/professions/alchemy"
+      ]
+    },
+    {
+      "item_id": 19998,
+      "name": "Bloodvine Lens",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=19998"
+      ]
+    },
+    {
+      "item_id": 19999,
+      "name": "Bloodvine Goggles",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=19999"
       ]
     },
     {
@@ -19640,6 +21343,52 @@
       ]
     },
     {
+      "item_id": 21569,
+      "name": "Firework Launcher",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21569"
+      ]
+    },
+    {
+      "item_id": 21570,
+      "name": "Cluster Launcher",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21570"
+      ]
+    },
+    {
       "item_id": 21571,
       "name": "Blue Rocket Cluster",
       "category": "utility",
@@ -19928,6 +21677,144 @@
       ]
     },
     {
+      "item_id": 21714,
+      "name": "Large Blue Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21714"
+      ]
+    },
+    {
+      "item_id": 21716,
+      "name": "Large Green Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21716"
+      ]
+    },
+    {
+      "item_id": 21717,
+      "name": "Large Purple Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21717"
+      ]
+    },
+    {
+      "item_id": 21718,
+      "name": "Large Red Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21718"
+      ]
+    },
+    {
+      "item_id": 21719,
+      "name": "Large White Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21719"
+      ]
+    },
+    {
+      "item_id": 21720,
+      "name": "Large Yellow Rocket Cluster",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=21720"
+      ]
+    },
+    {
       "item_id": 22246,
       "name": "Enchanted Mageweave Pouch",
       "category": "containers",
@@ -20121,6 +22008,75 @@
       "source_urls": [
         "https://bindonforever.com/item/22682",
         "https://bindonforever.com/professions/tailoring"
+      ]
+    },
+    {
+      "item_id": 22728,
+      "name": "Steam Tonk Controller",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=22728"
+      ]
+    },
+    {
+      "item_id": 34085,
+      "name": "Red Winter Clothes",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=34085"
+      ]
+    },
+    {
+      "item_id": 34087,
+      "name": "Green Winter Clothes",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=34087"
       ]
     },
     {
@@ -20410,6 +22366,52 @@
       "source_urls": [
         "https://bindonforever.com/item/234012",
         "https://bindonforever.com/professions/alchemy"
+      ]
+    },
+    {
+      "item_id": 237023,
+      "name": "Pop-Up Shrub",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=237023"
+      ]
+    },
+    {
+      "item_id": 239147,
+      "name": "Crusader's Knapsack",
+      "category": "containers",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=239147"
       ]
     },
     {
@@ -21313,6 +23315,29 @@
       ]
     },
     {
+      "item_id": 248820,
+      "name": "Torbernite",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=248820"
+      ]
+    },
+    {
       "item_id": 248821,
       "name": "Demonsage",
       "category": "trade_goods",
@@ -21629,6 +23654,29 @@
       ]
     },
     {
+      "item_id": 249426,
+      "name": "Pitchblende",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=249426"
+      ]
+    },
+    {
       "item_id": 249427,
       "name": "Pristine Leather",
       "category": "trade_goods",
@@ -21793,6 +23841,29 @@
         "https://bindonforever.com/professions/enchanting",
         "https://bindonforever.com/professions/engineering",
         "https://foreverwowcraft.com/data/classicbetapve--horde/plans/blacksmithing-plans.json"
+      ]
+    },
+    {
+      "item_id": 249726,
+      "name": "Azerothium Bar",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=249726"
       ]
     },
     {
@@ -24239,6 +26310,121 @@
       ]
     },
     {
+      "item_id": 254119,
+      "name": "Earthenweave Mantle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=254119"
+      ]
+    },
+    {
+      "item_id": 254121,
+      "name": "Earthenweave Vest",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=254121"
+      ]
+    },
+    {
+      "item_id": 254123,
+      "name": "Runecloth Cuffs",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=254123"
+      ]
+    },
+    {
+      "item_id": 254125,
+      "name": "Earthenweave Leggings",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=254125"
+      ]
+    },
+    {
+      "item_id": 254127,
+      "name": "Ghostweave Mantle",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "tailoring"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=254127"
+      ]
+    },
+    {
       "item_id": 254133,
       "name": "Mooncloth Reagent Bag",
       "category": "containers",
@@ -24755,6 +26941,470 @@
       ]
     },
     {
+      "item_id": 260807,
+      "name": "Compact Critter Carrier",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260807"
+      ]
+    },
+    {
+      "item_id": 260808,
+      "name": "EZ-Thro Tru-Trigger",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260808"
+      ]
+    },
+    {
+      "item_id": 260809,
+      "name": "Tru-Trigger Frag Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260809"
+      ]
+    },
+    {
+      "item_id": 260810,
+      "name": "SAF-T Disposable Parachute",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260810"
+      ]
+    },
+    {
+      "item_id": 260811,
+      "name": "Gnomish Army Knife",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260811"
+      ]
+    },
+    {
+      "item_id": 260812,
+      "name": "Loot-A-Rang",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260812"
+      ]
+    },
+    {
+      "item_id": 260813,
+      "name": "SAF-T Tube",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260813"
+      ]
+    },
+    {
+      "item_id": 260814,
+      "name": "SAF-T Clever Dynamite",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260814"
+      ]
+    },
+    {
+      "item_id": 260815,
+      "name": "EZ-Thro Shell",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260815"
+      ]
+    },
+    {
+      "item_id": 260816,
+      "name": "EZ-Thro Thorium Grenade",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260816"
+      ]
+    },
+    {
+      "item_id": 260817,
+      "name": "EZ-Thro Dark Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260817"
+      ]
+    },
+    {
+      "item_id": 260818,
+      "name": "EZ-Thro Mana Bomb",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260818"
+      ]
+    },
+    {
+      "item_id": 260819,
+      "name": "EZ-Thro Field Transporter: Gadgetzan",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260819"
+      ]
+    },
+    {
+      "item_id": 260820,
+      "name": "SAF-T Emergency Ripper: Everlook",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260820"
+      ]
+    },
+    {
+      "item_id": 260821,
+      "name": "EZ and SAF Field Transporter: Mt. Hyjal",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260821"
+      ]
+    },
+    {
+      "item_id": 260822,
+      "name": "Ultrasafe Rechargeable Battery",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260822"
+      ]
+    },
+    {
+      "item_id": 260823,
+      "name": "Dimensional Transporter - Mt. Hyjal",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input",
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260823"
+      ]
+    },
+    {
+      "item_id": 260825,
+      "name": "Ultralight Goblin Glider",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260825"
+      ]
+    },
+    {
+      "item_id": 260826,
+      "name": "Gnomish Weather Machine NYI",
+      "category": "components",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260826"
+      ]
+    },
+    {
+      "item_id": 260827,
+      "name": "Stealthman 52",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=260827"
+      ]
+    },
+    {
       "item_id": 264011,
       "name": "Craftsman's Writ: Elixir of Ogre's Strength",
       "category": "utility",
@@ -25094,6 +27744,29 @@
       ]
     },
     {
+      "item_id": 273129,
+      "name": "Essence of Anarchy",
+      "category": "trade_goods",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "input"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=273129"
+      ]
+    },
+    {
       "item_id": 273131,
       "name": "Bottled Screams",
       "category": "trade_goods",
@@ -25266,7 +27939,8 @@
       "name": "Swiftfeather Arrow",
       "category": "consumables",
       "tags": [
-        "engineering"
+        "engineering",
+        "profession-strategy"
       ],
       "professions": [
         "engineering"
@@ -25274,15 +27948,39 @@
       "roles": [
         "output"
       ],
-      "status": "excluded",
-      "pool": "core",
-      "reason": "The extracted client tooltip binds this item on pickup; it cannot be searched as a tradeable auction input or output.",
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
       "evidence": "client_data",
-      "auction_eligibility": "not_tradeable",
-      "binding": "bind_on_pickup",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
       "source_urls": [
         "https://bindonforever.com/item/274387",
-        "https://bindonforever.com/professions/engineering"
+        "https://bindonforever.com/professions/engineering",
+        "https://www.wowhead.com/forever/item=274387/swiftfeather-arrow"
+      ]
+    },
+    {
+      "item_id": 274388,
+      "name": "Swiftstrike Shot",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=274388"
       ]
     },
     {
@@ -25718,6 +28416,52 @@
       ]
     },
     {
+      "item_id": 279272,
+      "name": "SAF-T Ultra Precision Scope",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=279272"
+      ]
+    },
+    {
+      "item_id": 279273,
+      "name": "Hyper Deluxe Sniper Rifle Mk XVII",
+      "category": "equipment",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "bind_on_equip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=279273"
+      ]
+    },
+    {
       "item_id": 279943,
       "name": "Spinning Wheel",
       "category": "utility",
@@ -25934,6 +28678,29 @@
       ]
     },
     {
+      "item_id": 279989,
+      "name": "Anarchist's Workbench",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=279989"
+      ]
+    },
+    {
       "item_id": 279990,
       "name": "Alchemy Laboratory",
       "category": "consumables",
@@ -25955,6 +28722,29 @@
       "source_urls": [
         "https://bindonforever.com/item/279990",
         "https://bindonforever.com/professions/alchemy"
+      ]
+    },
+    {
+      "item_id": 284869,
+      "name": "Unsanctified Grenade",
+      "category": "consumables",
+      "tags": [
+        "profession-strategy"
+      ],
+      "professions": [
+        "engineering"
+      ],
+      "roles": [
+        "output"
+      ],
+      "status": "active",
+      "pool": "cold",
+      "reason": "Market dependency for Tailoring through 250 or Engineering through 300; sample in the cold rotation.",
+      "evidence": "client_data",
+      "auction_eligibility": "unverified",
+      "binding": "none_in_tooltip",
+      "source_urls": [
+        "https://www.wowhead.com/forever/item=284869"
       ]
     },
     {

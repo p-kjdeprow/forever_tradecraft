@@ -36,7 +36,7 @@ def _recipe(
     learning_rank: int | None = 195,
     yellow: int = 100,
 ) -> Recipe:
-    skill_line_id = 171 if profession == "alchemy" else 197
+    skill_line_id = {"alchemy": 171, "tailoring": 197, "engineering": 202}[profession]
     skill_line = SkillRequirement(skill_line_id, profession, 1, yellow, 80, 50, 0)
     teaching = () if learning_rank is None else (TeachingRequirement(5000, skill_line_id, learning_rank),)
     return Recipe(
@@ -323,11 +323,13 @@ def test_cooldown_caps_ranking_flow_and_rows_expose_shared_group():
     assert not any("unmeasured trials" in note for note in result["notes"])
 
 
-@pytest.mark.parametrize("profession", ["alchemy", "tailoring"])
+@pytest.mark.parametrize("profession,cap", [("alchemy", 300), ("tailoring", 250), ("engineering", 300)])
 @pytest.mark.parametrize("units_removed", [0, 10])
-def test_higher_skill_recipe_can_outrank_ready_recipe_without_training_penalty(profession, units_removed):
+def test_higher_skill_recipe_can_outrank_ready_recipe_without_training_penalty(
+    profession, cap, units_removed
+):
     ready = _recipe(spell_id=10, profession=profession, output_id=1000, learning_rank=140)
-    higher = _recipe(spell_id=11, profession=profession, output_id=1001, learning_rank=300)
+    higher = _recipe(spell_id=11, profession=profession, output_id=1001, learning_rank=cap)
     facts = _facts(output_sell=0, reagent_vendor_size=1, reagent_vendor_price=1)
     facts[1001] = ItemFacts(1001, 0, None, None, 20, 2)
     result = summary.build_trading_summary(
@@ -343,7 +345,7 @@ def test_higher_skill_recipe_can_outrank_ready_recipe_without_training_penalty(p
     rows = result["candidates"]
     assert [row["spell_id"] for row in rows] == [11, 10]
     assert rows[0]["needs_leveling"] is True
-    assert rows[1]["needs_leveling"] is False
+    assert rows[1]["needs_leveling"] is (profession == "engineering")
     assert Fraction(rows[0]["profit_per_item"]) > Fraction(rows[1]["profit_per_item"])
     assert [row["spell_id"] for row in rows if row["eligibility_skill"] <= 225] == [10]
     assert [row["spell_id"] for row in rows if row["eligibility_skill"] <= 300] == [11, 10]
@@ -385,9 +387,9 @@ def test_tailoring_caps_distinguish_exact_rank_from_yellow_threshold():
     assert 12 not in rows and 13 not in rows
 
 
-@pytest.mark.parametrize("profession", ["alchemy", "tailoring"])
-def test_candidate_pool_includes_skill_boundaries_through_300(profession):
-    ranks = [150, 151, 225, 226, 300, 301]
+@pytest.mark.parametrize("profession,cap", [("alchemy", 300), ("tailoring", 250), ("engineering", 300)])
+def test_candidate_pool_includes_each_profession_skill_boundary(profession, cap):
+    ranks = [150, 151, 225, 226, cap, cap + 1]
     recipes = [_recipe(spell_id=rank, profession=profession, learning_rank=rank) for rank in ranks]
     result = summary.build_trading_summary(
         _inputs(
@@ -397,9 +399,11 @@ def test_candidate_pool_includes_skill_boundaries_through_300(profession):
         )
     )
     rows = {row["spell_id"]: row for row in result["candidates"]}
-    assert set(rows) == {150, 151, 225, 226, 300}
+    assert set(rows) == {150, 151, 225, 226, cap}
     assert all(row["eligibility_skill"] == rank for rank, row in rows.items())
-    assert rows[300]["needs_leveling"] is True
+    assert rows[cap]["needs_leveling"] is True
+    if profession == "engineering":
+        assert rows[cap]["skill_note"] == "Engineering 300; verify training"
 
 
 def test_long_gaps_and_grouped_item_books_keep_profitable_rows_with_unknown_activity():
@@ -678,7 +682,9 @@ def test_missing_output_or_reagent_prices_are_excluded_and_empty_summary_is_vali
         "alchemy": 225,
         "tailoring": 150,
         "alchemy_planning_cap": 300,
-        "tailoring_planning_cap": 300,
+        "tailoring_planning_cap": 250,
+        "engineering": None,
+        "engineering_planning_cap": 300,
         "budget_copper": 100_000,
         "recipes_assumed_owned": True,
     }
@@ -692,7 +698,7 @@ def test_summary_loader_uses_fact_recipe_loader_return_order(monkeypatch):
 
     def load_books(*args, **kwargs):
         commodity_loads.append(kwargs)
-        return books
+        return {key: value for key, value in books.items() if key in kwargs["item_ids"]}
 
     monkeypatch.setattr(summary, "load_client_data", lambda conn, build: (facts, (recipe,)))
     monkeypatch.setattr(summary, "load_commodity_books", load_books)
@@ -713,7 +719,10 @@ def test_summary_loader_uses_fact_recipe_loader_return_order(monkeypatch):
 
     assert result["opportunities"][0]["reagents"][0]["cost"] == "80"
     assert result["scan"] == {"planned": 484, "queried": 484, "successful": 483}
-    assert commodity_loads[0]["start_t"] == ASOF - 24 * 3600
+    assert [(load["item_ids"], load["start_t"]) for load in commodity_loads] == [
+        ([1000], ASOF - 24 * 3600),
+        ([2000], ASOF - 3 * 3600),
+    ]
 
 
 def test_client_fact_loader_filters_status_and_rejects_missing_required_facts():

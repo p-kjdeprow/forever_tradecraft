@@ -27,7 +27,11 @@ from crowley_market.models import ItemFacts, Recipe
 
 ALCHEMY_SKILL = 225
 TAILORING_SKILL = 150
-PROFESSION_SKILL_CAP = 300
+PROFESSION_PROFILE: dict[str, tuple[int | None, int]] = {
+    "alchemy": (ALCHEMY_SKILL, 300),
+    "tailoring": (TAILORING_SKILL, 250),
+    "engineering": (None, 300),
+}
 BUDGET_COPPER = 100_000
 SHARE = Fraction(1, 10)
 PRICE_MAX_AGE_SECONDS = 3 * 60 * 60
@@ -36,11 +40,7 @@ ACTIVITY_WINDOW_SECONDS = ACTIVITY_WINDOW_HOURS * 3600
 LISTING_HOURS = 12
 MAX_CRAFTS = 5
 PROFILE_KEY = (
-    "alchemy",
-    ALCHEMY_SKILL,
-    "tailoring",
-    TAILORING_SKILL,
-    PROFESSION_SKILL_CAP,
+    tuple(PROFESSION_PROFILE.items()),
     BUDGET_COPPER,
     "profit-only",
     "rank-flow",
@@ -296,12 +296,10 @@ def _activity(inputs: TradingSummaryInputs, item_id: int, quote: _Quote, target_
 def _eligibility(recipe: Recipe) -> _Eligibility | None:
     """Resolve learning requirements without treating a yellow point as an exact rank."""
 
-    profile = {"alchemy": ALCHEMY_SKILL, "tailoring": TAILORING_SKILL}
-    caps = {"alchemy": PROFESSION_SKILL_CAP, "tailoring": PROFESSION_SKILL_CAP}
     candidates: list[_Eligibility] = []
-    for profession in sorted(recipe.professions & profile.keys()):
-        current = profile[profession]
-        cap = caps[profession]
+    for profession in sorted(recipe.professions & PROFESSION_PROFILE.keys()):
+        known_skill, cap = PROFESSION_PROFILE[profession]
+        current = known_skill or 0
         skill_lines = [line for line in recipe.acquisition.skill_lines if line.profession == profession]
         matching_ids = {line.skill_line_id for line in skill_lines}
         exact_ranks = [
@@ -309,9 +307,18 @@ def _eligibility(recipe: Recipe) -> _Eligibility | None:
         ]
         if exact_ranks:
             rank = min(exact_ranks)
+            if rank > cap:
+                continue
+            if known_skill is None:
+                candidates.append(
+                    _Eligibility(
+                        profession, rank, True, f"{profession.title()} {rank}; verify training", rank
+                    )
+                )
+                continue
             if rank <= current:
                 candidates.append(_Eligibility(profession, rank, False, f"{profession.title()} {rank}", rank))
-            elif rank <= cap:
+            else:
                 candidates.append(
                     _Eligibility(
                         profession, rank, True, f"{profession.title()} {rank}; leveling target", rank
@@ -532,10 +539,8 @@ def build_trading_summary(inputs: TradingSummaryInputs) -> dict[str, Any]:
         "activity_window_hours": ACTIVITY_WINDOW_HOURS,
         "scan": dict(inputs.scan),
         "profile": {
-            "alchemy": ALCHEMY_SKILL,
-            "tailoring": TAILORING_SKILL,
-            "alchemy_planning_cap": PROFESSION_SKILL_CAP,
-            "tailoring_planning_cap": PROFESSION_SKILL_CAP,
+            **{profession: skill for profession, (skill, _) in PROFESSION_PROFILE.items()},
+            **{f"{profession}_planning_cap": cap for profession, (_, cap) in PROFESSION_PROFILE.items()},
             "budget_copper": BUDGET_COPPER,
             "recipes_assumed_owned": True,
         },
@@ -628,28 +633,45 @@ def _load_sweep_sampling_plans(
 def _load_summary_in_snapshot(conn: Any, inputs: tuple[str, str, int, int, dict[str, int]]) -> dict[str, Any]:
     house_key, build, sweep_id, finished_epoch, scan = inputs
     facts, recipes_all = load_client_data(conn, build)
-    recipes = tuple(recipe for recipe in recipes_all if recipe.professions & {"alchemy", "tailoring"})
-    item_ids = sorted({item_id for recipe in recipes for item_id, _ in (*recipe.outputs, *recipe.reagents)})
+    recipes = tuple(recipe for recipe in recipes_all if _eligibility(recipe) is not None)
+    output_ids = {item_id for recipe in recipes for item_id, _ in recipe.outputs}
+    reagent_ids = {item_id for recipe in recipes for item_id, _ in recipe.reagents} - output_ids
+    item_ids = sorted(output_ids | reagent_ids)
     start_t = max(0, finished_epoch - ACTIVITY_WINDOW_SECONDS)
-    commodity_books = load_commodity_books(
-        conn,
-        house_key,
-        start_t=start_t,
-        end_t=finished_epoch,
-        client_build=build,
-    )
-    item_books = load_item_books(
-        conn,
-        house_key,
-        item_ids,
-        client_build=build,
-        start_t=start_t,
-        end_t=finished_epoch,
-    )
+    # Only finished goods use the 24-hour history. Reagents are costed from
+    # their newest valid quote and cannot use observations outside the price window.
+    reagent_start = max(0, finished_epoch - PRICE_MAX_AGE_SECONDS)
+    commodity_books: dict[int, list[Book]] = {}
+    item_books: dict[int, list[ItemBook]] = {}
+    for ids, window_start in ((output_ids, start_t), (reagent_ids, reagent_start)):
+        if not ids:
+            continue
+        ordered_ids = sorted(ids)
+        commodity_books.update(
+            load_commodity_books(
+                conn,
+                house_key,
+                start_t=window_start,
+                end_t=finished_epoch,
+                client_build=build,
+                item_ids=ordered_ids,
+            )
+        )
+        item_books.update(
+            load_item_books(
+                conn,
+                house_key,
+                ordered_ids,
+                client_build=build,
+                start_t=window_start,
+                end_t=finished_epoch,
+            )
+        )
     sweep_ids = {
         int(book.sweep_id)
-        for histories in (*commodity_books.values(), *item_books.values())
-        for book in histories
+        for kind in (commodity_books, item_books)
+        for item_id in output_ids
+        for book in kind.get(item_id, ())
         if type(book.sweep_id) is int
     }
     sweep_plans = _load_sweep_sampling_plans(conn, house_key, build, sweep_ids)

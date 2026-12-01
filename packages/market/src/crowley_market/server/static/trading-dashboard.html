@@ -81,8 +81,8 @@
     .strategy-name { min-width: 0; max-width: 100%; }
     .strategy-name h4 { overflow-wrap: anywhere; margin-bottom: .35rem; font-size: 1.05rem; }
     .rank { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: .25rem; }
-    .badge { display: inline-block; border-radius: 99px; padding: .1rem .5rem; margin: 0 .25rem .2rem 0; font-size: .78rem; font-weight: 700; white-space: nowrap; }
-    .badge.level { color: var(--warn); background: var(--accent-soft); max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+    .badge { display: inline-block; max-width: 100%; overflow-wrap: anywhere; border-radius: 99px; padding: .1rem .5rem; margin: 0 .25rem .2rem 0; font-size: .78rem; font-weight: 700; white-space: normal; }
+    .badge.level { color: var(--warn); background: var(--accent-soft); }
     .badge.ready { color: var(--good); background: color-mix(in srgb, var(--good) 15%, transparent); }
     .numbers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .6rem; margin: .75rem 0; }
     .metric { min-width: 0; border-left: 2px solid var(--line); padding-left: .55rem; }
@@ -165,14 +165,15 @@
         <h2>Crafting strategies by profession</h2>
         <p class="muted">Up to 25 strategies per profession with positive estimated profit at current prices. Activity history is informational. Batches use the assumed 10 g budget.</p>
       </div>
-      <div id="profile" class="profile">Alchemy 225 · Tailoring 150 · Maximum skill 225 · 10 g assumed</div>
+      <div id="profile" class="profile">Tailoring up to 250 · Engineering up to 300 · Maximum skill 300 · 10 g assumed</div>
     </div>
     <div class="summary-controls">
       <label for="profession-skill">Maximum profession skill</label>
       <select id="profession-skill" name="profession-skill">
         <option value="150">150</option>
-        <option value="225" selected>225</option>
-        <option value="300">300</option>
+        <option value="225">225</option>
+        <option value="250">250</option>
+        <option value="300" selected>300</option>
       </select>
       <label for="minimum-profit">Minimum net profit per item</label>
       <select id="minimum-profit" name="minimum-profit">
@@ -206,8 +207,10 @@
     const DASHBOARD_PROFILE = Object.freeze({
       alchemy: 225,
       tailoring: 150,
+      engineering: null,
       alchemy_planning_cap: 300,
-      tailoring_planning_cap: 300,
+      tailoring_planning_cap: 250,
+      engineering_planning_cap: 300,
       budget_copper: 100000,
       recipes_assumed_owned: true,
     });
@@ -215,9 +218,10 @@
     const SUMMARY_CACHE_PREFIX = "crowley.trading-summary";
     const SUMMARY_TIMEOUT_MS = 60_000;
     const LATEST_TIMEOUT_MS = 30_000;
-    const SUMMARY_PROFILE_KEY = "alchemy225-tailoring150-cap300-budget100000-owned-profit-only-rank-flow";
-    const PROFESSION_SKILL_LIMITS = [150, 225, 300];
-    const DEFAULT_PROFESSION_SKILL = 225;
+    const SUMMARY_PROFILE_KEY = "alchemy225-cap300-tailoring150-cap250-engineering-cap300-budget100000-owned-profit-only-rank-flow";
+    const PROFESSION_SKILL_LIMITS = [150, 225, 250, 300];
+    const DEFAULT_PROFESSION_SKILL = 300;
+    const PROFESSIONS = ["alchemy", "tailoring", "engineering"];
     const STRATEGIES_PER_PROFESSION = 25;
     const PROFESSION_SKILL_PREFERENCE_KEY = "crowley.dashboard.maximum-profession-skill.v1";
     const MIN_PROFIT_THRESHOLDS = [50, 100, 300, 500, 1000];
@@ -300,7 +304,7 @@
         const quantity = integerValue(item.quantity, `${itemLabel}.quantity`, 1);
         const eligibilitySkill = integerValue(item.eligibility_skill, `${itemLabel}.eligibility_skill`);
         if (eligibilitySkill > 300 || (item.required_skill !== null && eligibilitySkill !== item.required_skill)) throw new Error(`${itemLabel}.eligibility_skill is inconsistent`);
-        if (typeof item.name !== "string" || !item.name || !["alchemy", "tailoring"].includes(item.profession) || typeof item.skill_note !== "string") throw new Error(`${itemLabel} has invalid identity`);
+        if (typeof item.name !== "string" || !item.name || !PROFESSIONS.includes(item.profession) || typeof item.skill_note !== "string") throw new Error(`${itemLabel} has invalid identity`);
         if (typeof item.needs_leveling !== "boolean") throw new Error(`${itemLabel}.needs_leveling is invalid`);
         if (item.cooldown_group != null && typeof item.cooldown_group !== "string") throw new Error(`${itemLabel}.cooldown_group is invalid`);
         const unitPrice = exactRational(item.unit_list_price, `${itemLabel}.unit_list_price`);
@@ -669,11 +673,13 @@
         const heading = el("h4");
         append(heading, el("span", `#${index + 1}`, "rank"), document.createTextNode(item.name));
         append(name, heading);
-        const profession = el("div");
+        const profession = el("div", "", "strategy-name");
         append(profession,
           el("span", item.profession, "badge neutral"),
           el("span", item.skill_note, item.needs_leveling ? "badge level" : "badge ready"));
-        if (item.needs_leveling) append(profession, el("span", "Leveling target", "badge level"));
+        if (DASHBOARD_PROFILE[item.profession] === null || item.required_skill === null) {
+          append(profession, el("span", "Verify training", "badge level"));
+        } else if (item.needs_leveling) append(profession, el("span", "Leveling target", "badge level"));
         else append(profession, el("span", "Ready at current skill", "badge ready"));
         append(title, name, profession);
 
@@ -725,13 +731,13 @@
       }
       function renderSummary(summary, { fromCache = false, preserveStatus = false, filterChange = false } = {}) {
         const nextPriceAgeEntries = [];
-        const filtered = summary.candidates.filter((item) => item.eligibility_skill <= state.professionSkill && profitMeetsThreshold(item.profit_per_item, state.minimumProfitCopper));
+        const filtered = summary.candidates.filter((item) => item.eligibility_skill <= Math.min(state.professionSkill, DASHBOARD_PROFILE[item.profession + "_planning_cap"]) && profitMeetsThreshold(item.profit_per_item, state.minimumProfitCopper));
         let emptyMessage = "No strategies meet this minimum net profit per item and maximum profession skill at current prices.";
         if (!summary.candidatePoolComplete && filtered.length === 0) {
           emptyMessage = "No saved top-ten strategies meet this minimum. Lower-ranked results are unavailable until the complete candidate pool refreshes.";
         }
         let shown = 0;
-        const nextGroups = ["alchemy", "tailoring"].map((profession) => {
+        const nextGroups = PROFESSIONS.map((profession) => {
           const eligible = filtered.filter((item) => item.profession === profession);
           const visible = eligible.slice(0, STRATEGIES_PER_PROFESSION);
           shown += visible.length;
@@ -1105,7 +1111,7 @@
       });
       state.professionSkill = readProfessionSkillPreference();
       $("profession-skill").value = String(state.professionSkill);
-      const updateProfile = () => { $("profile").textContent = `Alchemy 225 · Tailoring 150 · Maximum skill ${state.professionSkill} · 10 g assumed`; };
+      const updateProfile = () => { $("profile").textContent = `Tailoring up to 250 · Engineering up to 300 · Maximum skill ${state.professionSkill} · 10 g assumed`; };
       updateProfile();
       $("profession-skill").addEventListener("change", () => {
         const selected = Number($("profession-skill").value);

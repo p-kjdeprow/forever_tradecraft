@@ -19,7 +19,7 @@ local function functionNames(value)
 end
 
 function ns.Probe()
-  local realmName = GetRealmName()
+  local _, realmName = UnitFullName("player")
   local region = GetCurrentRegion()
   local regionName = GetCurrentRegionName()
   local snapshotOK, contextOrError = pcall(ns.Context.Snapshot)

@@ -122,7 +122,11 @@ GameMenuFrame = {
   end,
 }
 function UnitFactionGroup() return harness.faction end
-function GetRealmName() return harness.realm end
+function GetRealmName() return "" end
+function UnitFullName(unit)
+  assert(unit == "player", "player realm query")
+  return harness.character, harness.realm
+end
 function GetZoneText() return harness.zone end
 function GetSubZoneText() return harness.subzone end
 function GetCurrentRegionName() return harness.regionName end

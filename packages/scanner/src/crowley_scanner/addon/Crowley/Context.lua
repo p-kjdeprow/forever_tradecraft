@@ -36,7 +36,7 @@ local DETECT = {
   end,
   ruleset = function(checkNative)
     if checkNative then
-      local realm = GetRealmName()
+      local _, realm = UnitFullName("player")
       if realm ~= TARGET.realm then
         error(("native realm %q does not match target %q"):format(tostring(realm), tostring(TARGET.realm)))
       end
@@ -86,6 +86,10 @@ end
 
 -- Raw client facts stored with every scan, so attribution can be re-derived server side.
 function Context.Snapshot()
+  local _, realm = UnitFullName("player")
+  if type(realm) ~= "string" or realm == "" then
+    error("native player realm must be a non-empty string")
+  end
   local playerFaction = UnitFactionGroup("player")
   if type(playerFaction) ~= "string" or playerFaction == "" then
     error("native player faction must be a non-empty string")
@@ -93,7 +97,7 @@ function Context.Snapshot()
   local version, build, _, interface = GetBuildInfo()
   return {
     character = UnitName("player"),
-    realm = GetRealmName(),
+    realm = realm,
     playerFaction = playerFaction,
     zone = GetZoneText(),
     subzone = GetSubZoneText(),

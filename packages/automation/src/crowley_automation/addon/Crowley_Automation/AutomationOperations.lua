@@ -70,12 +70,13 @@ end
 
 local function playerIdentity()
   if type(GetBuildInfo) ~= "function" or type(GetCurrentRegion) ~= "function" or
-      type(UnitName) ~= "function" or type(GetRealmName) ~= "function" or type(UnitFactionGroup) ~= "function" then
+      type(UnitName) ~= "function" or type(UnitFullName) ~= "function" or type(UnitFactionGroup) ~= "function" then
     error("native player identity APIs unavailable", 0)
   end
   local _, build, _, interface = GetBuildInfo()
   local region = GetCurrentRegion()
-  local character, realm = UnitName("player"), GetRealmName()
+  local character = UnitName("player")
+  local _, realm = UnitFullName("player")
   local faction = UnitFactionGroup("player")
   if type(build) ~= "string" or build == "" or not exactInteger(interface, 1, 100000) or
       not exactInteger(region, 1, 4294967295) or type(character) ~= "string" or character == "" or

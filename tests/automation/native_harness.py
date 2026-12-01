@@ -115,7 +115,11 @@ function UnitExists(unit)
   return false
 end
 function UnitFactionGroup() return state.faction end
-function GetRealmName() return state.realm end
+function GetRealmName() return "" end
+function UnitFullName(unit)
+  assert(unit == "player", "player realm query")
+  return state.character, state.realm
+end
 function GetZoneText() return state.zone end
 function CheckInteractDistance(unit, index) return state.inRange end
 function GetBindingAction(key) return state.bindings[key] end

@@ -21,11 +21,14 @@ crafting automation are outside scope. Steam Deck deployment was cancelled.
 
 - Forever build `1.60.1.71139`, target `forever-us-camwow7`, character Dandune,
   Alliance. The installed host owns launch, AH opening and save/ACK reloads.
+  On 71139, `GetRealmName()` returned an empty string in-world. The client
+  reports Hillmont from `UnitFullName("player")`, which both add-ons use for
+  native identity. The selected auction house key remains `us-normal-alliance`.
 - Compatible runtime is the 8b755b9 baseline plus the startup observation-retry
   hotfix. Natural-input/uinput and two-hour listing source changes are **not deployed**.
 - Catalog/target revision 13: 509 core + 468 cold IDs, six slices; 587 queries
   per sweep, 900-second cadence, 750-second cap. Existing IDs were preserved.
-- Server image: `sha256:351c4815b76555e9ad370c0fd83f842edb77b17d08d03fc89ad2adaef65cdd89`.
+- Server image: `sha256:1af82578eb1391d7a11299fd04897ed7642fbe4c2ede63cb6ae39fe525d32a0d`.
   Database and mounts were preserved. Source edits alone do not deploy packages.
 - Last qualification: sweeps 1011/1012 each queried all 567 items, including all
   176 route dependencies; durations 729/651s, starts 900s apart. These are historical

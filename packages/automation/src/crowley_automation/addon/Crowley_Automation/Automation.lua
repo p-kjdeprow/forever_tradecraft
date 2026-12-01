@@ -35,7 +35,7 @@ local function clientContext()
   local _, build, _, interface = GetBuildInfo()
   local region = GetCurrentRegion()
   local character = UnitName("player")
-  local realm = GetRealmName()
+  local _, realm = UnitFullName("player")
   local faction = UnitFactionGroup("player")
   local zone = GetZoneText()
   if not exactInteger(region, 1, 4294967295) then error("native region is unavailable") end

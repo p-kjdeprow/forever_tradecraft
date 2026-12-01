@@ -28,6 +28,9 @@ deposit indices, canonical policy/batch defaults, receipt validation and the sha
 frame reader together; verify both defaulted and explicit durations end to end.
 Absence from generated docs or one UI consumer does not establish a legacy global
 is unavailable; check primary callers and its actual guarded return contract.
+Forever 71139 can return an empty `GetRealmName()` in-world. Verify the second
+return of `UnitFullName("player")` and pin that native realm alongside the existing
+market attribution. Test both scanner and automation against the empty legacy name.
 Lua API stubs must forward varargs to argument counters; fixed signatures discard
 unexpected arguments before the counter can detect them. Assert exact failure
 reasons and use distinct simultaneous failures when testing precedence.
